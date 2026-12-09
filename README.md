@@ -8,9 +8,21 @@ These integrations use **Create and edit** access. Your assistant can read prese
 
 For read-only access, reports, or a different assistant, choose your permissions in [Connect](https://last-slide.com/connect).
 
+You can verify the hosted server in the [official MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers/com.last-slide%2Flast-slide/versions/latest) under `com.last-slide/last-slide`. Each assistant manages its own directory and workspace permissions.
+
 ## Install
 
 Choose one method per assistant. If you already installed the downloaded `last-slide-edit` marketplace, you can keep it. To switch to this repository, remove the old registration first using the commands below.
+
+### Claude Desktop, Claude on the web and ChatGPT
+
+If your workspace allows custom connections, follow the [Claude connector guide](https://last-slide.com/connect?preset=edit&client=claude-web) or [ChatGPT setup guide](https://last-slide.com/connect?preset=edit&client=chatgpt). Name the connection **Last Slide** and use the full server URL, including the permission choice.
+
+```text
+https://last-slide.com/api/mcp?preset=edit
+```
+
+Choose OAuth if asked. Sign in to Last Slide and review access. If you cannot add a connection, your workspace owner may need to enable it. See the [Claude instructions](https://support.claude.com/en/articles/11175166-get-started-with-custom-connectors-using-remote-mcp) or [ChatGPT instructions](https://help.openai.com/en/articles/12584461-connecting-custom-mcp-servers-in-chatgpt) for account requirements.
 
 ### Claude Code
 
