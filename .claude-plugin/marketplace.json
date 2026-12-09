@@ -1,0 +1,14 @@
+{
+  "name": "last-slide-edit",
+  "description": "Create and edit in Last Slide. Sign in and check this connection’s permissions before starting.",
+  "owner": {
+    "name": "Murhaf Abulees"
+  },
+  "plugins": [
+    {
+      "name": "last-slide-edit",
+      "source": "./plugins/claude",
+      "description": "Create and edit in Last Slide. Sign in and check this connection’s permissions before starting."
+    }
+  ]
+}

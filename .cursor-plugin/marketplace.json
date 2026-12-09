@@ -1,0 +1,17 @@
+{
+  "name": "last-slide-edit",
+  "owner": {
+    "name": "Murhaf Abulees"
+  },
+  "metadata": {
+    "description": "Create private Last Slide presentations from notes, edit one slide, review a talk and add live polls.",
+    "version": "1.0.1"
+  },
+  "plugins": [
+    {
+      "name": "last-slide-edit",
+      "source": "./plugins/cursor",
+      "description": "Create private Last Slide presentations from notes, edit one slide, review a talk and add live polls."
+    }
+  ]
+}

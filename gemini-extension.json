@@ -1,0 +1,47 @@
+{
+  "name": "last-slide-edit",
+  "version": "1.0.1",
+  "description": "Create and edit in Last Slide. Sign in and check this connection’s permissions before starting.",
+  "mcpServers": {
+    "last-slide-edit": {
+      "httpUrl": "https://last-slide.com/api/mcp?preset=edit",
+      "includeTools": [
+        "check_connection",
+        "list_starters",
+        "inspect_starter",
+        "list_presentations",
+        "get_presentation",
+        "get_presentation_settings",
+        "read_file",
+        "create_presentation",
+        "copy_presentation",
+        "rename_presentation",
+        "list_files",
+        "list_slides",
+        "read_slide",
+        "preview_slide",
+        "list_revisions",
+        "compile_check",
+        "review_slide",
+        "create_workspace_export",
+        "get_slide_questions",
+        "get_slide_question_formats",
+        "apply_edits",
+        "set_slide_questions",
+        "set_slide_question_formats",
+        "create_workspace_import",
+        "edit_slides",
+        "write_file",
+        "str_replace",
+        "update_presentation",
+        "restore_revision",
+        "list_assets",
+        "get_asset",
+        "upload_asset",
+        "create_asset_upload",
+        "complete_asset_upload",
+        "import_asset_url"
+      ]
+    }
+  }
+}

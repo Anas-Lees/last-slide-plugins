@@ -1,0 +1,48 @@
+{
+  "mcpServers": {
+    "last-slide-edit": {
+      "url": "https://last-slide.com/api/mcp?preset=edit",
+      "scopes": [
+        "decks:read",
+        "decks:write"
+      ],
+      "enabled_tools": [
+        "check_connection",
+        "list_starters",
+        "inspect_starter",
+        "list_presentations",
+        "get_presentation",
+        "get_presentation_settings",
+        "read_file",
+        "create_presentation",
+        "copy_presentation",
+        "rename_presentation",
+        "list_files",
+        "list_slides",
+        "read_slide",
+        "preview_slide",
+        "list_revisions",
+        "compile_check",
+        "review_slide",
+        "create_workspace_export",
+        "get_slide_questions",
+        "get_slide_question_formats",
+        "apply_edits",
+        "set_slide_questions",
+        "set_slide_question_formats",
+        "create_workspace_import",
+        "edit_slides",
+        "write_file",
+        "str_replace",
+        "update_presentation",
+        "restore_revision",
+        "list_assets",
+        "get_asset",
+        "upload_asset",
+        "create_asset_upload",
+        "complete_asset_upload",
+        "import_asset_url"
+      ]
+    }
+  }
+}

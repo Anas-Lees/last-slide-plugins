@@ -1,0 +1,41 @@
+{
+  "name": "last-slide-edit",
+  "version": "1.0.1",
+  "description": "Create and edit in Last Slide. Sign in and check this connection’s permissions before starting.",
+  "author": {
+    "name": "Murhaf Abulees",
+    "url": "https://last-slide.com/connect"
+  },
+  "homepage": "https://last-slide.com/connect",
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Last Slide · Online · Create and edit",
+    "shortDescription": "Create and edit in Last Slide",
+    "longDescription": "Create and edit in Last Slide. Sign in and check this connection’s permissions before starting.",
+    "developerName": "Murhaf Abulees",
+    "category": "Productivity",
+    "capabilities": [
+      "Read",
+      "Write"
+    ],
+    "websiteURL": "https://last-slide.com/connect",
+    "privacyPolicyURL": "https://last-slide.com/privacy",
+    "termsOfServiceURL": "https://last-slide.com/terms",
+    "defaultPrompt": [
+      "Check my Last Slide connection and tell me what it can do."
+    ],
+    "brandColor": "#414CFF",
+    "composerIcon": "./assets/last-slide.png",
+    "logo": "./assets/last-slide.png"
+  },
+  "repository": "https://github.com/Anas-Lees/last-slide-plugins",
+  "license": "MIT",
+  "keywords": [
+    "presentations",
+    "slides",
+    "speaker-notes",
+    "polls",
+    "mcp"
+  ]
+}

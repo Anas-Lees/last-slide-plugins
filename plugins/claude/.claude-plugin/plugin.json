@@ -1,0 +1,19 @@
+{
+  "name": "last-slide-edit",
+  "version": "1.0.1",
+  "description": "Create and edit in Last Slide. Sign in and check this connection’s permissions before starting.",
+  "author": {
+    "name": "Murhaf Abulees",
+    "url": "https://last-slide.com/connect"
+  },
+  "homepage": "https://last-slide.com/connect",
+  "repository": "https://github.com/Anas-Lees/last-slide-plugins",
+  "license": "MIT",
+  "keywords": [
+    "presentations",
+    "slides",
+    "speaker-notes",
+    "polls",
+    "mcp"
+  ]
+}
