@@ -1,0 +1,20 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "last-slide-edit",
+  "displayName": "Last Slide",
+  "description": "Turn notes into a private presentation, edit slides, add a poll and review speaker notes in Last Slide.",
+  "version": "1.0.1",
+  "logo": "plugins/codex/assets/last-slide.png",
+  "author": {
+    "name": "Murhaf Abulees",
+    "url": "https://last-slide.com/connect"
+  },
+  "homepage": "https://last-slide.com/connect",
+  "repository": "https://github.com/Anas-Lees/last-slide-plugins",
+  "license": "MIT",
+  "suggestedPrompts": [
+    "Check my Last Slide connection and summarize what it can do.",
+    "Turn my notes into five private slides with a live poll and give me the Studio link.",
+    "Rewrite slide three for clarity and leave the other slides as they are."
+  ]
+}

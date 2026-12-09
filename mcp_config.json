@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "api": {
+      "serverUrl": "https://last-slide.com/api/mcp?preset=edit"
+    }
+  }
+}

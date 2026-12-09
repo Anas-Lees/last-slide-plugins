@@ -38,6 +38,18 @@ gemini extensions install https://github.com/Anas-Lees/last-slide-plugins
 
 Review the extension before approving it. Restart Gemini CLI and run `/mcp auth last-slide-edit` if prompted.
 
+### Google Antigravity
+
+Clone this repository and install the plugin from its root directory.
+
+```sh
+git clone https://github.com/Anas-Lees/last-slide-plugins.git
+agy plugin validate --strict ./last-slide-plugins
+agy plugin install ./last-slide-plugins
+```
+
+Sign in to Last Slide when prompted. Ask the assistant to check the connection before opening a deck.
+
 ### Cursor and VS Code
 
 - [Install in Cursor](https://cursor.com/install-mcp?name=last-slide-edit&config=eyJ1cmwiOiJodHRwczovL2xhc3Qtc2xpZGUuY29tL2FwaS9tY3A%2FcHJlc2V0PWVkaXQifQ%3D%3D) or use the [Cursor setup guide](https://last-slide.com/connect?preset=edit&client=cursor).
