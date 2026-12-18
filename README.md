@@ -130,7 +130,7 @@ gemini extensions uninstall last-slide-edit
 
 ## Package contents
 
-Version **1.0.1** contains manifests, workflow instructions and the Last Slide icon. Claude Code, Codex and Cursor use separate plugin folders because their MCP configuration formats differ. Gemini CLI reads the extension and skills at the repository root. All four connect to the same [permission-specific service](https://last-slide.com/.well-known/oauth-protected-resource?preset=edit).
+Version **1.0.2** contains manifests, workflow instructions and the Last Slide icon. Claude Code, Codex and Cursor use separate plugin folders because their MCP configuration formats differ. Gemini CLI reads the extension and skills at the repository root. All four connect to the same [permission-specific service](https://last-slide.com/.well-known/oauth-protected-resource?preset=edit).
 
 ## License
 

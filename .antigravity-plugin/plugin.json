@@ -3,7 +3,7 @@
   "name": "last-slide-edit",
   "displayName": "Last Slide",
   "description": "Turn notes into a private presentation, edit slides, add a poll and review speaker notes in Last Slide.",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "logo": "plugins/codex/assets/last-slide.png",
   "author": {
     "name": "Murhaf Abulees",
